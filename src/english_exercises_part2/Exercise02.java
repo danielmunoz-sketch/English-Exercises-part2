@@ -12,13 +12,13 @@ public class Exercise02 {
 		//Declare the int variable age
 		int age;
 		
-		//Declare the int variable age
+		//Declare the int variable currentYear
 		int currentYear;
 		
-		//Declare the int variable age
+		//Declare the int variable birthYear
 		int birthYear;
 		
-		//Show the enter user's age
+		//Ask user's age
 		System.out.print("Enter your age: ");
 		
 		//Read the age
@@ -31,7 +31,7 @@ public class Exercise02 {
 		birthYear = currentYear - age ;
 		
 		//Show the birth year
-		System.out.println("You were born in: " + birthYear);
+		System.out.println("You were born in " + birthYear);
 		
 		//Close the scanner
 		reader.close();

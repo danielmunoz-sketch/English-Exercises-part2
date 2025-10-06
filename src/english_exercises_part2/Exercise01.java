@@ -17,13 +17,13 @@ public class Exercise01 {
 		//Show program title 
 		System.out.println("Program to calculate new price with tax");
 		 
-		//Show the enter price line 
+		//Ask the price 
 		System.out.print("Enter price: ");
 		 
 		//Read the user input for price
 		price = reader.nextDouble();
 		 
-		//Show the enter tax line
+		//Ask the tax
 		System.out.println("Enter tax: ");
 		
 		//Read the user input for tax
@@ -33,7 +33,7 @@ public class Exercise01 {
 		price = price * (1 + tax / 100);
 		
 		//Show the price with tax
-		System.out.println("The new price with tax is: " + price );
+		System.out.println("The new price with tax is " + price );
 		
 		//Close the scanner
 		reader.close();
